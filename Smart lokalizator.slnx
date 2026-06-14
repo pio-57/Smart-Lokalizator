@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Smart lokalizator.Api/SmartLokalizator.Api.csproj" Id="c601e665-3cd5-4bc4-8771-0b5245b7f6a4" />
+  <Project Path="Smart lokalizator/SmartLokalizator.csproj" />
+</Solution>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Smart_lokalizator.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:SmartLokalizator"
+    Title="Smart_lokalizator">
+
+    <TabBar>
+        <ShellContent
+            Title="Pokoje"
+            ContentTemplate="{DataTemplate local:RoomsPage}"
+            Route="RoomsPage" />
+
+        <ShellContent
+            Title="Szukaj"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="SearchPage" />
+        <ShellContent
+            Title="Wyloguj"
+            ContentTemplate="{DataTemplate local:LogoutPage}"
+            Route="LogoutPage" />
+    </TabBar>
+
+</Shell>

@@ -1,0 +1,16 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmartLokalizator.LogoutPage"
+             Title="Wyloguj">
+
+    <VerticalStackLayout Padding="24"
+                         Spacing="12"
+                         VerticalOptions="Center">
+        <Label Text="Czy chcesz się wylogować?"
+               FontSize="22"
+               HorizontalOptions="Center" />
+
+        <Button Text="Wyloguj"
+                Clicked="OnLogoutClicked" />
+    </VerticalStackLayout>
+</ContentPage>

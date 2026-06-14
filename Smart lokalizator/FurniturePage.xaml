@@ -1,0 +1,38 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmartLokalizator.FurniturePage"
+             Title="Meble">
+
+    <VerticalStackLayout Padding="24" Spacing="12">
+        <Label x:Name="TitleLabel"
+               Text="Meble"
+               FontSize="28"
+               FontAttributes="Bold" />
+        <Button Text="Dodaj mebel"
+        Clicked="OnAddFurnitureClicked" />
+
+        <CollectionView x:Name="FurnitureCollection"
+                        SelectionMode="Single"
+                        SelectionChanged="OnFurnitureSelected">
+            <CollectionView.ItemTemplate>
+				<DataTemplate>
+					<Border Padding="12" Margin="0,4">
+						<Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+							<Label Text="{Binding Name}"
+								   FontSize="18"
+								   VerticalOptions="Center" />
+
+							<Button Grid.Column="1"
+									Text="Edytuj"
+									Clicked="OnEditFurnitureClicked" />
+
+							<Button Grid.Column="2"
+									Text="Usuń"
+									Clicked="OnDeleteFurnitureClicked" />
+						</Grid>
+					</Border>
+				</DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

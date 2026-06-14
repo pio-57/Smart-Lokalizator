@@ -1,0 +1,37 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmartLokalizator.ItemsPage"
+             Title="Przedmioty">
+
+    <VerticalStackLayout Padding="24" Spacing="12">
+        <Label x:Name="TitleLabel"
+               Text="Przedmioty"
+               FontSize="28"
+               FontAttributes="Bold" />
+        
+        <Button Text="Dodaj przedmiot"
+        Clicked="OnAddItemClicked" />
+
+        <CollectionView x:Name="ItemsCollection">
+            <CollectionView.ItemTemplate>
+				<DataTemplate>
+					<Border Padding="12" Margin="0,4">
+						<Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+							<Label Text="{Binding Name}"
+								   FontSize="18"
+								   VerticalOptions="Center" />
+
+							<Button Grid.Column="1"
+									Text="Edytuj"
+									Clicked="OnEditItemClicked" />
+
+							<Button Grid.Column="2"
+									Text="Usuń"
+									Clicked="OnDeleteItemClicked" />
+						</Grid>
+					</Border>
+				</DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

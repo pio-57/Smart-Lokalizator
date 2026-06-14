@@ -1,0 +1,33 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmartLokalizator.MainPage"
+             Title="Szukaj">
+    
+
+    <VerticalStackLayout Padding="24" Spacing="12">
+        <Label Text="Smart Lokalizator"
+               FontSize="28"
+               HorizontalOptions="Center" />
+
+        <Entry x:Name="SearchEntry"
+               Placeholder="Wpisz nazwę przedmiotu" />
+
+        <Button Text="Szukaj"
+                Clicked="OnSearchClicked" />
+
+        <CollectionView x:Name="ResultsCollection">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <VerticalStackLayout Padding="8">
+                        <Label Text="{Binding ItemName}"
+                               FontSize="18"
+                               FontAttributes="Bold" />
+                        <Label Text="{Binding RoomName}" />
+                        <Label Text="{Binding FurnitureName}" />
+                        <Label Text="{Binding ShelfName}" />
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>
